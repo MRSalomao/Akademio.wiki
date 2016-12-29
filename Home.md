@@ -2,7 +2,7 @@ Welcome to the Akademio wiki!
 
 You can find the page with all our resources/tutorials/information here!
 
-## ReactJS
+## ReactJS with Redux
 
 * [ES6](https://www.youtube.com/playlist?list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif)
 * [Webpack](https://www.youtube.com/watch?v=9kJVYpOqcVU)
