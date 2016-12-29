@@ -13,5 +13,7 @@ You can find the page with all our resources/tutorials/information here!
 ## Firebase
 
 * [Firebase Homepage](https://firebase.google.com/)
+* [Firebase YouTube Channel](https://www.youtube.com/watch?v=WacqhiI-g_o&list=PLl-K7zZEsYLlP-k-RKFa7RyNPa9_wCH2s)
+* [Firebase for SQL developers playlist](https://www.youtube.com/watch?v=WacqhiI-g_o&list=PLl-K7zZEsYLlP-k-RKFa7RyNPa9_wCH2s)
 
 ## ElasticSearch
