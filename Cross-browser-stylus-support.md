@@ -7,4 +7,8 @@ It's coming!
 
 Wacom's driver doesn't seem to be working. Marcello couldn't get it working, even after installing the drivers and restarting the browser. 
 
+The Apple Pencil still lacks support for subpixel coordinates as well:
+"Also, we should ask Apple to add subpixel resolution to the touch event coordinates. Right now the coordinates is quantized to 1 logic pixel, so the strokes from the apple pencil is quite jittered."
+* https://forums.developer.apple.com/thread/31124
+
 HTML5's PointerEvents look very promising, though.
